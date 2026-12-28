@@ -1,0 +1,6 @@
+# Pasta principal onde estão os arquivos .png_ (as subpastas entram também).
+# Use aspas simples, para as barras do Windows funcionarem.
+origem = 'COLE AQUI O ENDEREÇO DA PASTA'
+
+# Pasta onde as imagens convertidas serão salvas.
+saida = 'E:\Nova pasta\output'
